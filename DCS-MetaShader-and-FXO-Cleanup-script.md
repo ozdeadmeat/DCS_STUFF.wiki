@@ -1,3 +1,3 @@
 The DCS Metashader and FXO cleanup script is designed to check your game version and your video card driver version. If a different version is detected from the last time it is run it will remove all the metashader and fxo files from your DCS profile folder and terrain folders. It will also provide a detailed log in the root of the DCS Profile folder you have specified.
 
-INSTRUCTIONS ON HOW TO USE CAN BE FOUND HERE
+[INSTRUCTIONS ON HOW TO USE CAN BE FOUND HERE](https://github.com/ozdeadmeat/DCS_STUFF/wiki/How-to-use-DCS-MetaShader-and-FXO-Cleanup-script)
